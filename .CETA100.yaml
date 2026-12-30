@@ -4,15 +4,7 @@ external_components:
     components: [ uartex ]
     refresh: always
 
-#CETA100 control
-uart:
-  - id: uart_bus
-    tx_pin: 17 #3
-    rx_pin: 16 #1
-    baud_rate: 9600 #port = serial.Serial(serialDevice, baudrate=9600, timeout=60.0, bytesize=serial.EIGHTBITS, stopbits=serial.STOPBITS_ONE, parity=serial.PARITY_NONE, xonxoff=False, rtscts=False, dsrdtr=False)
-    stop_bits: 1
-#    debug:
-#      direction: BOTH
+
 
 # https://github.com/eigger/espcomponents/tree/master/components/uartex
 uartex:
